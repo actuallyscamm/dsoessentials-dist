@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-19T18:23:57.7411607Z",
+  "generated": "2026-12-05T18:07:45.4517855Z",
   "launcher": {
     "version": "1.4.0",
     "published": "2026-11-15T10:57:53.1917444Z",
@@ -17,19 +17,33 @@
   },
   "channels": {
     "release": {
-      "version": "1.7.0",
-      "published": "2026-11-19T18:23:57.7407958Z",
+      "version": "1.7.1",
+      "published": "2026-12-05T18:07:45.4514026Z",
       "package": {
-        "url": "https://github.com/actuallyscamm/dsoessentials-dist/releases/download/release-1.7.0/release-1.7.0.bin",
-        "size": 165123676,
-        "sha256": "86459fefcb879a7daff2b0bb66f753a71a0ff0dd0286197676bb15223b4afc09",
-        "plain": "002f8fc70d314fac4d167c49cf56108dc07d713cd0f154e5760092fa36967d33",
+        "url": "https://github.com/actuallyscamm/dsoessentials-dist/releases/download/release-1.7.1/release-1.7.1.bin",
+        "size": 166067036,
+        "sha256": "66ce95a50784b12268be1e5054aebd15c82758c1b9c911f9eb4b77f9c1cfae0d",
+        "plain": "e5a7fda5f9c93e1a86a69d394802305372f88b94806ae4f27bd7242b6bf11571",
         "enc": "aes-256-gcm",
-        "salt": "Uz7NQrOmFDPGzpe\u002BKvglGw==",
-        "nonce": "S20GSo2yrIY=",
-        "keyId": "release-1.7.0-fcbddf65"
+        "salt": "3CLVywn6H1aVsxouxTBEDA==",
+        "nonce": "m6\u002BVwfY7KuI=",
+        "keyId": "release-1.7.1-f7bd7e7c"
       },
       "history": [
+        {
+          "version": "1.7.0",
+          "published": "2026-11-19T18:23:57.7407958Z",
+          "package": {
+            "url": "https://github.com/actuallyscamm/dsoessentials-dist/releases/download/release-1.7.0/release-1.7.0.bin",
+            "size": 165123676,
+            "sha256": "86459fefcb879a7daff2b0bb66f753a71a0ff0dd0286197676bb15223b4afc09",
+            "plain": "002f8fc70d314fac4d167c49cf56108dc07d713cd0f154e5760092fa36967d33",
+            "enc": "aes-256-gcm",
+            "salt": "Uz7NQrOmFDPGzpe\u002BKvglGw==",
+            "nonce": "S20GSo2yrIY=",
+            "keyId": "release-1.7.0-fcbddf65"
+          }
+        },
         {
           "version": "1.6.2",
           "published": "2026-11-07T20:55:26.6885506Z",
@@ -84,20 +98,6 @@
             "salt": "t/CBX46FiNVdt/CluETLRA==",
             "nonce": "h9nE1bjzq/w=",
             "keyId": "release-1.5.3-f4e5671c"
-          }
-        },
-        {
-          "version": "1.5.2",
-          "published": "2026-10-25T12:13:28.2077137Z",
-          "package": {
-            "url": "https://github.com/actuallyscamm/dsoessentials-dist/releases/download/release-1.5.2/release-1.5.2.bin",
-            "size": 164197686,
-            "sha256": "b5c80702a512ef5081d8413170ac801c2f444722962c42a141eba0f60fd08dd7",
-            "plain": "76ec3497c3b3657fd6bb829464d5744b9c4584148398e2b631cc7e5f40ddfd0d",
-            "enc": "aes-256-gcm",
-            "salt": "q40zIv2A6Ltm5d7X3jPsjQ==",
-            "nonce": "COOG9kBdO9s=",
-            "keyId": "release-1.5.2-ed3daf68"
           }
         }
       ]
