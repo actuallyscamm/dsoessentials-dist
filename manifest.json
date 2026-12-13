@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T11:31:16.9021146Z",
+  "generated": "2026-12-13T12:32:45.9114140Z",
   "launcher": {
     "version": "1.4.0",
     "published": "2026-11-15T10:57:53.1917444Z",
@@ -104,16 +104,16 @@
     },
     "dev": {
       "version": "1.7.2-beta.1",
-      "published": "2026-12-13T11:31:16.9017889Z",
+      "published": "2026-12-13T12:32:45.9110488Z",
       "package": {
         "url": "https://github.com/actuallyscamm/dsoessentials-dist/releases/download/dev-1.7.2/dev-1.7.2-beta.1.bin",
-        "size": 166226858,
-        "sha256": "82f8a902be7ab802b89457a488c6e5aef0dd0afb1ac3e665b7d0048fed2085ab",
-        "plain": "07d32a8473b0a4e62c164ab37474df52907997fab82b90c56aeb1f3bb2f4700f",
+        "size": 166251434,
+        "sha256": "891e8caf1971ed1f696a6fbf6cebc8295528a6be0e1a8b26ad04a4600fdcae06",
+        "plain": "cf407e646d4e5f27212cdf4468bebb81e42491be62d72c3d0716d67db4b73655",
         "enc": "aes-256-gcm",
-        "salt": "tdcEfBz/h/o7oH6\u002B7WHtKg==",
-        "nonce": "U\u002BPerM/SgsA=",
-        "keyId": "dev-1.7.2-beta.1-69937efb"
+        "salt": "gwUojUFi7w\u002BaOCVEvr9HQQ==",
+        "nonce": "MDt2fUkOmP8=",
+        "keyId": "dev-1.7.2-beta.1-95824e7d"
       },
       "history": [
         {
